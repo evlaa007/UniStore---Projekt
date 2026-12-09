@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UniStore  |  Produktet</title>
+<link rel="stylesheet" href="faqjapare.css">
+    </head>
+    <body>
+<header>
+    <div class="container navbar">
+        <a href="ballina.html" class="logo">
+            Uni<span>Store.</span>
+        </a>
+        <nav> 
+            <a href="ballina.html">Ballina</a>
+            <a href="faqjapare.html" class="active">Produktet</a>
+            <a href="sellprodukt.html">Shit produktin</a>
+            <a href="sell.html">Shit produktin</a>
+            <a href="login.html">Kyçu</a>
+            <a href="register.html" class="register-btn">Regjistrohu</a>
+        </nav>
+    </div>
+</header>
+<main>
+    <section class="market-heading">
+        <div class="container">
+            <span class="small-title">UNISTORE MARKETPLACE</span>
+            <h1>Eksploro produktet</h1>
+            <p>Gjej gjithçka që të duhet për studimet tua.</p>
+        </div>
+    </section>
+    <section class="container products-section">
+        <div class="filter-box">
+            <input type="text"
+            id="searchInput"
+            placeholder="Kërko produktin...">
+            <select id="categoryFilter">
+                <option value="all">Të gjitha kategoritë</option>
+                <option value="libra">Libra</option>
+                <option value="elektronike">Elektronikë</option>
+                <option value="aksesore">Aksesorë</option>
+            </select>
+        </div>
+        <div class="product-container" id="productList">
+            <article class="product-card" data-category="libra">
+                <img src="c:\Users\Amar\OneDrive\Desktop\UniStore-Rikthim\images.jpg" alt="Libër">
+                <img src="c:\Users\Amar\Desktop\UniStore\images (2).jpg" alt="Libër">
+                <div class="product-info">
+                    <span>Libra</span>
+                    <h3>Libër i Matematikës </h3>
+                    <p>Libër në gjendje shumë të mirë.</p>
+                    <div class="product-bottom">
+                        <strong>8 €</strong>
+                        <button class="detail-btn">Shiko</button>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card" data-category="elektronike">
+                <img src="c:\Users\Amar\OneDrive\Desktop\UniStore-Rikthim\images (1).jpg" alt="Laptop">
+                <img src="c:\Users\Amar\Desktop\UniStore\images (3).jpg" alt="Laptop">
+                <div class="product-info">
+                    <span>Elektronikë</span>
+                    <h3>Laptop Lenovo</h3>
+                    <p>Ideal për studime dhe punë.</p>
+                    <div class="product-bottom">
+                        <strong>250 €</strong>
+                        <button class="detail-btn">Shiko</button>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card" data-category="aksesore">
+                <img src="c:\Users\Amar\OneDrive\Desktop\UniStore-Rikthim\images (2).jpg" alt="Çantë">
+                <img src="c:\Users\Amar\Desktop\UniStore\images (4).jpg" alt="Çantë">
+                <div class="product-info">
+                    <span>Aksesorë</span>
+                    <h3>Çantë shpine</h3>
+                    <p>Çantë praktike për fakultet.</p>
+                    <div class="product-bottom">
+                        <strong>15 €</strong>
+                        <button class="detail-btn">Shiko</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <p id="noResults" class="no-results">Nuk u gjet asnjë produkt</p>
+    </section>
+</main>
+<footer>
+    <div class="footer-bottom">
+        <p>© 2026 UniStore. Të gjitha të drejtat e rezervuara.</p>
+    </div>
+</footer>
+<script src="faqjapare.js"></script>
+    </body>
+</html>
