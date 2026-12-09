@@ -3,30 +3,14 @@
     padding: 0;
     box-sizing: border-box;
 }
-html{
-    scrollbar-gutter: stable;
-}
 body{
     font-family: Arial, Helvetica, sans-serif;
     background-color: #f5f7fb;
     color: #17233c;
-    line-height: 1.6;
-}
-a{
-    text-decoration: none;
 }
 .container{
     width: 90%;
     max-width: 1200px;
-    margin:0 auto;
-}
-header{
-    width: 100%;
-    background-color: white;
-    border-bottom: 1px solid #e8edf4;
-}
-.navbar{
-    min-height: 80px;
     margin: auto;
 }
 header{
@@ -40,13 +24,6 @@ header{
     align-items: center;
 }
 .logo{
-    font-size: 28px;
-    font-weight: bold;
-    color: #193b65;
-    flex-shrink: 0;
-}
-.logo span{
-    color: #3976c5;
     text-decoration: none;
     font-size: 27px;
     font-weight: bold;
@@ -58,17 +35,6 @@ header{
 nav{
     display: flex;
     align-items: center;
-    justify-content: flex-end;
-    gap: 28px;
-    white-space: nowrap;
-}
-nav a{
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    color: #555;
-    font-size: 15px;
-    height: 42px;
     gap: 25px;
 }
 nav a{
@@ -79,18 +45,6 @@ nav a{
 }
 nav a :hover,
 nav a.active{
-    color: #3976c5;
-}
-nav .register.btn{
-    background-color: #193b65;
-    color: white;
-    padding: 0px 20px;
-    border-radius: 7px;
-    height: 42px;
-}
-nav .register.btn :hover{
-    background-color: #3976c5;
-    color: white;
     color: #3978e8;
 }
 .register.btn{
@@ -111,52 +65,6 @@ nav .register.btn :hover{
     letter-spacing: 2px;
 }
 .market-heading h1{
-    font-size: 42px;
-    margin: 10px 0;
-    color: #193b65;
-}
-.market-heading p{
-    color: #718096;
-    font-size: 17px;
-}
-.product-section{
-    display: flex;
-    align-items: flex-start;
-    gap: 30px;
-    padding-top: 45px;
-    padding-bottom: 60px;
-}
-.filter-box input,
-.filter-box select{
-    width: 100%;
-    padding: 11px;
-    border: 1px solid #dce2ec;
-    border-radius: 8px;
-    background-color: white;
-    margin-bottom: 12px;
-    font-size: 15px;
-    outline: none;
-}
-.filter-box h3{
-    color: #193b65;
-    margin-bottom: 15px;
-}
-.filter-box{
-    width: 230px;
-    flex-shrink: 0;
-    background-color: white;
-    padding: 22px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
-}
-.product-container{
-    flex: 1;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px;
-}
-.product-card{
-    background-color: white;
     font-size: 38px;
     margin: 15px 0;
     color: #17233c;
@@ -208,11 +116,6 @@ nav .register.btn :hover{
 }
 .product-card img{
     width: 100%;
-    height: 210px;
-    object-fit: cover;
-}
-.product-info{
-    padding: 18px;
     height: 220px;
     object-fit: cover;
 }
@@ -229,14 +132,6 @@ nav .register.btn :hover{
     margin-bottom: 12px;
 }
 .product-info h3{
-    color: #193b65;
-    font-size: 18px;
-    margin-bottom: 8px;
-}
-.product-info p{
-    color: #718096;
-    font-size: 14px;
-
     font-size: 20px;
     margin-bottom: 10px;
 }
@@ -244,17 +139,11 @@ nav .register.btn :hover{
     color: #777;
     font-size: 14px;
     line-height: 1.5;
-
 }
 .product-bottom{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-top: 15px;
-}
-.product-bottom strong{
-    color: #3976c5;
-    font-size: 18px;
     padding: 0 20px 20px;
 }
 .product-bottom strong{
@@ -264,9 +153,6 @@ nav .register.btn :hover{
 .detail-btn{
     background-color: #3978e8;
     color: white;
-    font-size: 13px;
-    padding: 9px 14px;
-    border-radius: 6px;
     border: none;
     padding: 10px 17px;
     border-radius: 6px;
@@ -277,9 +163,6 @@ nav .register.btn :hover{
     background-color: #245fc5;
 }
 .no-results{
-    text-align: center;
-    color: #718096;
-    padding: 30px;
     display: none;
     text-align: center;
     color: #777;
@@ -289,34 +172,6 @@ nav .register.btn :hover{
 footer{
     background-color: #17233c;
     color: white;
-    padding: 22px;
-    margin-top: 40px;
-    text-align: center;
-}
-.footer p{
-    font-size: 14px;
-}
-@media (max-width: 950px){
-    .navbar{
-        gap: 15px;
-    }
-    nav{
-        gap: 15px;
-    }
-    nav a {
-        font-size: 14px;
-    }
-    .product-container{
-        grid-template-columns: repeat(2, minmax(o, 1fr));
-    }
-
-}
-@media (max-width: 650px){
-    .navbar{
-        flex-direction: column;
-        gap: 15px;
-        padding: 18px 0;
-        justify-content: center;
     padding: 25px 0;
     text-align: center;
 }
@@ -332,34 +187,14 @@ footer{
     nav {
         flex-wrap: wrap;
         justify-content: center;
-        gap:10px 15px;
-        padding: 18px 0;
         gap: 15px;
     }
     .market-heading{
         padding: 45px 0;
     }
     .market-heading h1{
-        font-size: 30px;
+        font-size: 28px;
     }
-    .market-heading p{
-        font-size: 15px;
-    }
-    .filter-box{
-        width: 100%;
-    }
-    .product-section{
-        flex-direction: column;
-    }
-   .product-container{
-    width: 100%;
-    grid-template-columns: 1fr;
-   }
-   .main-form{
-    padding: 22px;
-    font-size: 28px;
-   }
-}
     .filter-box{
         flex-direction: column;
     }
