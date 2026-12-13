@@ -267,19 +267,30 @@ nav .register-btn:hover{
 }
 .hero-image{
     flex: 1.2;
+    max-width: 720px;
+    width: 100%;
     display: flex;
     justify-content: flex-start;
     align-items: center;
+    overflow: hidden;
     
 
 }
 .hero-image img{
     max-width: 720px;
-    height: auto;
     display: block;
     width: 100%;
     border-radius: 16px;
+    aspect-ratio: 18 / 12;
+    object-fit: cover;
     box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+.slider-controls{
+display: flex;
+align-items: center;
+justify-content: center;
+gap:16px;
+margin-top: 20px;
 }
 
 
