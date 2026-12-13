@@ -28,7 +28,7 @@ const prevSlide=document.getElementById("prevSlide");
 const dots=document.querySelectorAll(".slider-dot");
 let curretSlide =0;
 function showSlide(index){
-    if(!heroTitle || !heroDescription ||! heroImage){
+    if(!heroTitle || !heroDescription || !heroImage){
         return;
     }
     curretSlide =index;
