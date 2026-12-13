@@ -47,8 +47,8 @@ function showSlide(index){
 
 }
 
-if(nextButton){
-    nextButton.addEventListener("click", function(){
+if(nextSlide){
+    nextSlide.addEventListener("click", function(){
         curretSlide++;
         if(curretSlide>= slides.length){
             curretSlide=0;
@@ -56,8 +56,8 @@ if(nextButton){
         showSlide(curretSlide);
     });
 }
-if(prevButton){
-    prevButton.addEventListener("click",function(){
+if(prevSlide){
+    prevSlide.addEventListener("click",function(){
         curretSlide--;
         if(curretSlide<0){
             curretSlide=slides.length -1;
