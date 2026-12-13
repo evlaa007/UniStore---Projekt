@@ -55,10 +55,12 @@ border-bottom: 1px solid #e8edf4;
     flex-shrink: 0;
 
 }
-.logo span{
-    color:#3976c5;
+.logo .uni{
+    color:#000000;
 }
-
+.logo .store{
+    color: #3976b5;
+}
 nav{
     display: flex;
     align-items: center;
