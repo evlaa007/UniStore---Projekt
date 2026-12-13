@@ -463,9 +463,6 @@ footer{
     nav{
         gap:15px;
     }
-    nav a{
-        gap: 15px;
-    }
     .hero-content{
         gap:25px;
     }
@@ -473,9 +470,12 @@ footer{
         font-size: 36px;
     }
     .category-container{
+        display: grid;
         grid-template-columns: repeat(2, 1fr);
     }
     .product-container{
+        display:grid;
+        gap: 24px;
         grid-template-columns: repeat(2, 1fr);
     }
 }
@@ -501,15 +501,16 @@ nav a{
 .hero{
     padding: 45px 0;
 }
-.hero-content{
+.hero-container{
     flex-direction: column;
     text-align: center;
+    gap: 28px;
 }
 .hero-text h1{
     font-size: 34px;
 }
 .hero-buttons,
-hero-info {
+.hero-info {
     justify-content: center;
 }
 .hero-image img{
