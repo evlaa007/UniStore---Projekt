@@ -2,19 +2,19 @@ const slides =[
     {
         title: "Bli dhe shit produkte me studentë.",
         description: "Platforma ku studentët mund të blejnë dhe shesin libra, pajisje elektronike dhe produkte të tjera në mënyrë të lehtë.",
-        image: "c:/Users/Admin/Desktop/uni supplies.jpg",
+        image: "uni supplies.jpg",
         alt: "Libra dhe materiale për studentë"
     },
     {
         title: "Gjej gjithçka që të nevojitet për studime.",
         description: "Eksploro libra, laptopë, kufje dhe shumë produkete të tjera të publikuara nga studentët.",
-        image: "c:/Users/Admin/Desktop/Projekti/Laptop.jpg",
+        image: "images (1).jpg",
         alt: "Laptop dhe pajisje elektronike"
     },
     {
         title:"Shit produktet që nuk të nevojiten më",
         description: "Publiko produktin tënd dhe bëhu pjesë e komunitetit",
-        image: "c:/Users/Admin/Desktop/Projekti/Qantë.jpg",
+        image: "images (2).jpg",
         alt: "Qantë dhe aksesorë të ndryshëm"
     },
 ];
