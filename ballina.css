@@ -22,7 +22,7 @@ a {
     text-decoration: none;   
 }
 a:visited{
-    color: #3976b5;
+    color: #000000;
 }
 .section{
     padding: 75px 0;
@@ -445,9 +445,13 @@ footer{
     gap: 30px;
     align-items: center;
 }
-.footer-logo{
-    font-size: 23px;
+.footer-logo .uni{
+    font-size: 28px;
     font-weight: bold;
+    color: #000000;
+}
+.footer-logo.store{
+    color: #ffffff;
 }
 
 .footer-bottom{
